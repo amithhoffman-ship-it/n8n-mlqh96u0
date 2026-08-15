@@ -11,3 +11,10 @@ The `render.yaml` file defines the following resources:
 - A Render Postgres database that stores n8n data
 
 Each of the above uses a free instance type by default.
+
+## Shipment Tracking Agent
+
+See [`apps-script/README.md`](apps-script/README.md) for a Google Apps
+Script agent that scans Gmail daily for shipment updates, checks the
+current status via TrackingMore, and emails a daily summary. It runs
+independently of the n8n deployment above.
